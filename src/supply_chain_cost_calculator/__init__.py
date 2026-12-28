@@ -1,4 +1,4 @@
-﻿from .calculator import (
+from .calculator import (
     CostBreakdown,
     calculate_landed_cost,
     selling_price_for_margin,
