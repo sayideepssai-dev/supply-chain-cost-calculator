@@ -1,0 +1,19 @@
+﻿[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supply-chain-cost-calculator"
+version = "0.1.0"
+description = "A transparent landed-cost calculator for procurement and distribution."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Sayideep"}]
+dependencies = []
+
+[project.scripts]
+supply-cost = "supply_chain_cost_calculator.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
